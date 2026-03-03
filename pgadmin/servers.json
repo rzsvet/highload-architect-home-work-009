@@ -1,0 +1,13 @@
+{
+    "Servers": {
+        "1": {
+            "Name": "Local PostgreSQL",
+            "Group": "Servers",
+            "Host": "haproxy-postgres",
+            "Port": 5000,
+            "MaintenanceDB": "postgres",
+            "Username": "root",
+            "PassFile": "/pgpass"
+        }
+    }
+}
